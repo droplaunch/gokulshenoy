@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-base="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>the social journal</title>
+<meta name="description" content="a digital space where i share my journey, projects, and thoughts.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://thesocialjournal.netlify.app/index.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="the social journal">
+<meta property="og:title" content="the social journal"><meta property="og:description" content="a digital space where i share my journey, projects, and thoughts.">
+<meta property="og:url" content="https://thesocialjournal.netlify.app/index.html"><meta property="og:image" content="https://thesocialjournal.netlify.app/assets/images/og.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body id="top">
+<div data-slot="header"></div>
+<main>
+<section class="hero" aria-labelledby="home-title">
+<div class="hero-orbit" aria-hidden="true">
+<svg viewBox="0 0 620 520" fill="none" focusable="false">
+<defs>
+<radialGradient id="planet-surface" cx="32%" cy="24%" r="76%">
+<stop stop-color="#567362"/><stop offset=".4" stop-color="#263f34"/><stop offset=".76" stop-color="#14261f"/><stop offset="1" stop-color="#0b1410"/>
+</radialGradient>
+<linearGradient id="planet-rim" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#a6c9ad"/><stop offset=".55" stop-color="#4b6958"/><stop offset="1" stop-color="#21382d"/>
+</linearGradient>
+<pattern id="orbit-stars" width="111" height="117" patternUnits="userSpaceOnUse">
+<circle cx="13" cy="42" r="1" fill="#b1e5c1" opacity=".48"/><circle cx="68" cy="18" r=".7" fill="#b1e5c1" opacity=".3"/><circle cx="94" cy="86" r="1" fill="#b1e5c1" opacity=".27"/>
+</pattern>
+<radialGradient id="orbit-stars-fade"><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+<mask id="orbit-star-mask"><rect width="620" height="520" fill="url(#orbit-stars-fade)"/></mask>
+</defs>
+<rect width="620" height="520" fill="url(#orbit-stars)" mask="url(#orbit-star-mask)"/>
+<circle cx="310" cy="260" r="212" stroke="#26382f" stroke-dasharray="2 7"/>
+<path d="M310 33v20m0 414v20M83 260h20m414 0h20" stroke="#486052"/>
+<ellipse cx="310" cy="260" rx="268" ry="68" transform="rotate(-24 310 260)" stroke="#4b6655" stroke-opacity=".65"/>
+<g class="orbit-planet">
+<circle cx="310" cy="260" r="163" stroke="#32483a"/>
+<circle cx="310" cy="260" r="155" fill="url(#planet-surface)" stroke="url(#planet-rim)"/>
+<g class="orbit-grid" stroke="#adcfb2" stroke-opacity=".29" transform="rotate(-24 310 260)">
+<ellipse cx="310" cy="260" rx="98" ry="154"/><ellipse cx="310" cy="260" rx="44" ry="154"/>
+<path d="M310 106v308M157 260h306m-294-60c62 33 220 33 282 0m-282 120c62-33 220-33 282 0M212 142c46 29 150 29 196 0M212 378c46-29 150-29 196 0"/>
+</g>
+</g>
+<g transform="rotate(-24 310 260)">
+<path d="M42 260a268 68 0 0 0 536 0" stroke="#92bf9d" stroke-opacity=".74"/>
+<g class="orbit-satellite"><circle r="10" fill="#90c7a1" opacity=".16"/><circle r="3" fill="#b0eac2"/></g>
+</g>
+</svg>
+</div>
+<div class="wrap hero-inner">
+<p class="hi" id="greeting">welcome!</p>
+<h1 id="home-title">gokul<br>shenoy<i>.</i></h1>
+<p>a digital space where i share my journey, projects, and thoughts.</p>
+<a class="scroll" href="#about">↓ scroll</a>
+<button class="orbit-toggle" type="button" aria-pressed="false" hidden>pause orbit</button>
+</div>
+</section>
+<div class="wrap">
+<section class="s home-section intro" id="about" aria-labelledby="intro-heading">
+<p class="label">01 / introduction</p>
+<h2 id="intro-heading">i’m a computer engineering student at the <em>university of cincinnati.</em></h2>
+<p class="lead">i build robots, make music, and write about what i’m figuring out along the way. i’m especially interested in assistive tech and in getting ideas off the screen and into the real world.</p>
+<a class="more" href="about.html">more about me →</a>
+</section>
+<section class="s home-section" id="interests" aria-labelledby="interests-heading">
+<h2 class="label" id="interests-heading">02 / interests</h2>
+<ul class="interest-grid">
+<li class="interest-feature"><span class="interest-mark" aria-hidden="true">⌘</span><div><h3>robotics &amp; electronics</h3><p>circuits, rovers, and building things that move.</p></div></li>
+<li><span class="interest-mark" aria-hidden="true">♪</span><div><h3>music</h3><p>making records and getting lost in them.</p></div></li>
+<li><span class="interest-mark" aria-hidden="true">◉</span><div><h3>photography</h3><p>everyday life through my dslr.</p></div></li>
+<li><span class="interest-mark" aria-hidden="true">¶</span><div><h3>reading &amp; writing</h3><p>books, ideas, and the digital journal.</p></div></li>
+<li><span class="interest-mark" aria-hidden="true">◎</span><div><h3>basketball</h3><p>playing the game and watching kobe.</p></div></li>
+</ul>
+</section>
+</div>
+<div class="marquee"><div>seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾</div></div>
+<div class="wrap">
+<section class="s home-section" style="border:0"><h2 class="label">03 / writing</h2>
+<div data-slot="posts" data-limit="4"></div>
+<a class="more" href="posts.html">view all writing →</a></section>
+<section class="s home-section"><h2 class="label">04 / projects</h2>
+<div data-slot="project-rows" data-limit="6"></div>
+<a class="more" href="projects.html">see the full gallery →</a></section>
+<section class="s home-section" id="stack" aria-labelledby="stack-heading">
+<h2 class="label" id="stack-heading">05 / stack</h2>
+<dl class="stack-list">
+<div><dt>languages</dt><dd><ul><li>python</li><li>java</li><li>javascript</li><li>sql</li><li>html / css</li></ul></dd></div>
+<div><dt>frameworks &amp; tools</dt><dd><ul><li>react</li><li>flask</li><li>git</li></ul></dd></div>
+<div><dt>hardware &amp; design</dt><dd><ul><li>arduino</li><li>ftc sdk</li><li>onshape</li><li>tinkercad</li></ul></dd></div>
+</dl>
+</section>
+<section class="s resume-preview" aria-labelledby="resume-heading">
+<div><p class="label">06 / resume</p><h2 id="resume-heading">engineering &amp; beyond.</h2><p>My computer engineering studies at the University of Cincinnati, undergraduate research on an agricultural rover, and work in robotics and CS education.</p></div>
+<a class="btn" href="resume.html">view my resume <span aria-hidden="true">→</span></a>
+</section>
+<section class="cta s"><h2 class="rv">let's connect and create.</h2>
+<a class="btn" href="contact.html">get in touch →</a></section>
+</div>
+</main>
+<div data-slot="footer"></div>
+<script src="assets/js/posts.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/fx.js"></script>
+</body>
+</html>
