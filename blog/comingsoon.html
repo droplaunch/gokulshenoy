@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>coming soon — the social journal</title>
+<meta name="description" content="a new album is on the way.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="../assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<main class="boot" id="boot">
+<div><pre id="log"></pre><div class="bar"><i id="fill"></i></div>
+<div class="done"><h1>coming soon<span style="color:var(--acc)">.</span></h1>
+<p>this album is dropping on all dsps soon. stay tuned — it's more than just music. it's a graduation.</p>
+<a class="btn" href="../index.html">← back home</a></div></div>
+</main>
+<script>
+const lines=["initializing...","loading digital sound protocols...","connecting to audio host...","verifying track metadata...","awaiting drop..."];
+const log=document.getElementById('log'),boot=document.getElementById('boot');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){boot.classList.add('ready')}else{
+let i=0;(function next(){if(i<lines.length){log.textContent+=(i?'\n':'')+'> '+lines[i++];setTimeout(next,600)}else{document.getElementById('fill').style.width='100%';setTimeout(()=>boot.classList.add('ready'),2400)}})();}
+</script>
+</body>
+</html>
