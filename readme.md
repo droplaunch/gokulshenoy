@@ -1,5 +1,5 @@
-# the social journal
-rambling through the moments of chaos. live at https://thesocialjournal.netlify.app
+# gokulshenoy.com
+rambling through the moments of chaos. live at https://gokulshenoy.vercel.app
 
 static site, no build step.
 
