@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en" data-base="">
 <head>
@@ -15,10 +16,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link href="assets/css/style.css" rel="stylesheet">
 </head>
+
 <body id="top">
 <div data-slot="header"></div>
+
 <main>
+
 <section class="hero" aria-labelledby="home-title">
+
 <div class="hero-orbit" aria-hidden="true">
 <svg viewBox="0 0 620 520" fill="none" focusable="false">
 <defs>
@@ -52,6 +57,7 @@
 </g>
 </svg>
 </div>
+
 <div class="wrap hero-inner">
 <p class="hi" id="greeting">welcome!</p>
 <h1 id="home-title">gokul<br>shenoy<i>.</i></h1>
@@ -60,13 +66,28 @@
 <button class="orbit-toggle" type="button" aria-pressed="false" hidden>pause orbit</button>
 </div>
 </section>
+
 <div class="wrap">
+
 <section class="s home-section intro" id="about" aria-labelledby="intro-heading">
+
 <p class="label">01 / introduction</p>
+
+<!-- Profile photograph -->
+<img
+    src="assets/images/gokul.webp"
+    alt="Gokul Sanjeev Shenoy"
+    class="intro-photo"
+    loading="lazy"
+>
+
 <h2 id="intro-heading">i’m a computer engineering student at the <em>university of cincinnati.</em></h2>
+
 <p class="lead">i build robots, make music, and write about what i’m figuring out along the way. i’m especially interested in assistive tech and in getting ideas off the screen and into the real world.</p>
+
 <a class="more" href="about.html">more about me →</a>
 </section>
+
 <section class="s home-section" id="interests" aria-labelledby="interests-heading">
 <h2 class="label" id="interests-heading">02 / interests</h2>
 <ul class="interest-grid">
@@ -77,15 +98,25 @@
 <li><span class="interest-mark" aria-hidden="true">◎</span><div><h3>basketball</h3><p>playing the game and watching kobe.</p></div></li>
 </ul>
 </section>
+
 </div>
+
 <div class="marquee"><div>seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾ seek &amp; tell ✾ rambling through the moments of chaos ✾</div></div>
+
 <div class="wrap">
-<section class="s home-section" style="border:0"><h2 class="label">03 / writing</h2>
+
+<section class="s home-section" style="border:0">
+<h2 class="label">03 / writing</h2>
 <div data-slot="posts" data-limit="4"></div>
-<a class="more" href="posts.html">view all writing →</a></section>
-<section class="s home-section"><h2 class="label">04 / projects</h2>
+<a class="more" href="posts.html">view all writing →</a>
+</section>
+
+<section class="s home-section">
+<h2 class="label">04 / projects</h2>
 <div data-slot="project-rows" data-limit="6"></div>
-<a class="more" href="projects.html">see the full gallery →</a></section>
+<a class="more" href="projects.html">see the full gallery →</a>
+</section>
+
 <section class="s home-section" id="stack" aria-labelledby="stack-heading">
 <h2 class="label" id="stack-heading">05 / stack</h2>
 <dl class="stack-list">
@@ -94,17 +125,30 @@
 <div><dt>hardware &amp; design</dt><dd><ul><li>arduino</li><li>ftc sdk</li><li>onshape</li><li>tinkercad</li></ul></dd></div>
 </dl>
 </section>
+
 <section class="s resume-preview" aria-labelledby="resume-heading">
-<div><p class="label">06 / resume</p><h2 id="resume-heading">engineering &amp; beyond.</h2><p>My computer engineering studies at the University of Cincinnati, undergraduate research on an agricultural rover, and work in robotics and CS education.</p></div>
+<div>
+<p class="label">06 / resume</p>
+<h2 id="resume-heading">engineering &amp; beyond.</h2>
+<p>My computer engineering studies at the University of Cincinnati, undergraduate research on an agricultural rover, and work in robotics and CS education.</p>
+</div>
 <a class="btn" href="resume.html">view my resume <span aria-hidden="true">→</span></a>
 </section>
-<section class="cta s"><h2 class="rv">let's connect and create.</h2>
-<a class="btn" href="contact.html">get in touch →</a></section>
+
+<section class="cta s">
+<h2 class="rv">let's connect and create.</h2>
+<a class="btn" href="contact.html">get in touch →</a>
+</section>
+
 </div>
 </main>
+
 <div data-slot="footer"></div>
+
 <script src="assets/js/posts.js"></script>
 <script src="assets/js/site.js"></script>
 <script src="assets/js/fx.js"></script>
+
 </body>
 </html>
+```
