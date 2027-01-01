@@ -35,7 +35,25 @@ nav a.on{border-bottom:1px solid var(--acc)}
 .hero p{max-width:34ch;color:#b4beb6;margin:0 0 10px}
 .scroll{display:inline-block;margin-top:28px;font-family:var(--mono);font-size:.8rem;color:var(--mute)}
 .scroll:hover{color:var(--acc)}
+/* Introduction profile photograph */
+.intro-photo {
+    display: block;
+    width: 130px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    margin: 0 0 28px;
+}
 
+@media (max-width: 640px) {
+    .intro-photo {
+        width: 110px;
+        height: 130px;
+        margin-bottom: 22px;
+    }
+}
 section.s{padding:64px 0;border-top:1px solid var(--line)}
 .label{font-size:.75rem;color:var(--mute);letter-spacing:.04em;margin:0 0 28px}
 h2{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.02em;margin:0 0 18px;line-height:1.15}
